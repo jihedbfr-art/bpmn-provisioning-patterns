@@ -80,8 +80,8 @@ class TimerCorrelationRaceIT {
         // Start process with 1 second timeout
         runtimeService.startProcessInstanceByKey("number-portability-saga", requestId, Map.of(
                 "msisdn", "+21620000000",
-                "donorOperator", "Ooredoo",
-                "recipientOperator", "Orange",
+                "donorOperator", "OperatorA",
+                "recipientOperator", "OperatorB",
                 "donorResponseTimeout", "PT1S"
         ));
 

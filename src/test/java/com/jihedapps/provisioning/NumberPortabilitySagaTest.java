@@ -53,8 +53,8 @@ class NumberPortabilitySagaTest {
     private Map<String, Object> validRequestVariables(String timeout) {
         return Map.of(
                 "msisdn", "+21620000000",
-                "donorOperator", "Ooredoo",
-                "recipientOperator", "Orange",
+                "donorOperator", "OperatorA",
+                "recipientOperator", "OperatorB",
                 "donorResponseTimeout", timeout
         );
     }
@@ -132,8 +132,8 @@ class NumberPortabilitySagaTest {
         org.junit.jupiter.api.Assertions.assertThrows(RuntimeException.class, () ->
                 runtimeService.startProcessInstanceByKey(PROCESS_KEY, requestId, Map.of(
                         "msisdn", "",
-                        "donorOperator", "Ooredoo",
-                        "recipientOperator", "Orange",
+                        "donorOperator", "OperatorA",
+                        "recipientOperator", "OperatorB",
                         "donorResponseTimeout", "PT30M"
                 )));
 

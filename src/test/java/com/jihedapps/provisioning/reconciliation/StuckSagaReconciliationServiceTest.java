@@ -37,8 +37,8 @@ class StuckSagaReconciliationServiceTest {
     private Map<String, Object> variables() {
         return Map.of(
                 "msisdn", "+21620000000",
-                "donorOperator", "Ooredoo",
-                "recipientOperator", "Orange",
+                "donorOperator", "OperatorA",
+                "recipientOperator", "OperatorB",
                 "donorResponseTimeout", "PT2H"
         );
     }

@@ -26,7 +26,7 @@ To start a saga:
 ```bash
 curl -X POST http://localhost:8080/api/portability \
   -H "Content-Type: application/json" \
-  -d '{"msisdn":"+21620000000","donorOperator":"Ooredoo","recipientOperator":"Orange"}'
+  -d '{"msisdn":"+21620000000","donorOperator":"OperatorA","recipientOperator":"OperatorB"}'
 ```
 
 To submit a donor response:
