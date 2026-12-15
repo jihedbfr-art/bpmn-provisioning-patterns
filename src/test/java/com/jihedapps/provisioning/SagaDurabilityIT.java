@@ -54,8 +54,8 @@ class SagaDurabilityIT {
 
             ProcessInstance instance = runtimeService.startProcessInstanceByKey("number-portability-saga", requestId, Map.of(
                     "msisdn", "+21620000000",
-                    "donorOperator", "Ooredoo",
-                    "recipientOperator", "Orange",
+                    "donorOperator", "OperatorA",
+                    "recipientOperator", "OperatorB",
                     "donorResponseTimeout", "PT30M"
             ));
             processInstanceId = instance.getId();

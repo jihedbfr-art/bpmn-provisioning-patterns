@@ -74,8 +74,8 @@ class DonorResponseIdempotencyIT {
         String requestId = UUID.randomUUID().toString();
         runtimeService.startProcessInstanceByKey("number-portability-saga", requestId, Map.of(
                 "msisdn", "+21620000000",
-                "donorOperator", "Ooredoo",
-                "recipientOperator", "Orange",
+                "donorOperator", "OperatorA",
+                "recipientOperator", "OperatorB",
                 "donorResponseTimeout", "PT30M"
         ));
 

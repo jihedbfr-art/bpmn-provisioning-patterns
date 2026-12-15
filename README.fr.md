@@ -27,7 +27,7 @@ Pour démarrer une saga :
 ```bash
 curl -X POST http://localhost:8080/api/portability \
   -H "Content-Type: application/json" \
-  -d '{"msisdn":"+21620000000","donorOperator":"Ooredoo","recipientOperator":"Orange"}'
+  -d '{"msisdn":"+21620000000","donorOperator":"OperatorA","recipientOperator":"OperatorB"}'
 ```
 
 Pour soumettre la réponse du donneur :

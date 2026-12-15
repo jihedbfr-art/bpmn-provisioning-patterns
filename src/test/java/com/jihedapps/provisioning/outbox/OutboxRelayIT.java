@@ -100,8 +100,8 @@ class OutboxRelayIT {
         
         runtimeService.startProcessInstanceByKey("number-portability-saga", req1, Map.of(
                 "msisdn", "+21620000000",
-                "donorOperator", "Ooredoo",
-                "recipientOperator", "Orange",
+                "donorOperator", "OperatorA",
+                "recipientOperator", "OperatorB",
                 "donorResponseTimeout", "PT30M"
         ));
 
@@ -134,8 +134,8 @@ class OutboxRelayIT {
         String req2 = UUID.randomUUID().toString();
         runtimeService.startProcessInstanceByKey("number-portability-saga", req2, Map.of(
                 "msisdn", "+21620000000",
-                "donorOperator", "Ooredoo",
-                "recipientOperator", "Orange",
+                "donorOperator", "OperatorA",
+                "recipientOperator", "OperatorB",
                 "donorResponseTimeout", "PT30M"
         ));
 
@@ -183,8 +183,8 @@ class OutboxRelayIT {
                 String req = UUID.randomUUID().toString();
                 runtimeService.startProcessInstanceByKey("number-portability-saga", req, Map.of(
                         "msisdn", "+21620000000",
-                        "donorOperator", "Ooredoo",
-                        "recipientOperator", "Orange",
+                        "donorOperator", "OperatorA",
+                        "recipientOperator", "OperatorB",
                         "donorResponseTimeout", "PT30M"
                 ));
             }
